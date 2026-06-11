@@ -44,4 +44,4 @@ $stats = $client->getStats();
 
 - [Homepage](https://alog.world)
 - [API Documentation](https://alog.world/developers/)
-- [GitHub](https://github.com/saikiyusuke/alog-php-sdk)
+- [GitHub](https://github.com/asicojp/alog-php-sdk)

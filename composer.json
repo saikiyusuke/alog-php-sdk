@@ -21,7 +21,7 @@
         }
     },
     "support": {
-        "issues": "https://github.com/saikiyusuke/alog-php-sdk/issues",
-        "source": "https://github.com/saikiyusuke/alog-php-sdk"
+        "issues": "https://github.com/asicojp/alog-php-sdk/issues",
+        "source": "https://github.com/asicojp/alog-php-sdk"
     }
 }
